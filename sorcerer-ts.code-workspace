@@ -1,16 +1,20 @@
 {
-	"folders": [
-		{
-			"path": "."
-		},
-		{
-			"path": "../colorvaluechart"
-		},
-		{
-			"path": "../../../python/sorcerer"
-		}
-	],
-	"settings": {
-		"typescript.tsdk": "node_modules/typescript/lib"
-	}
+  "folders": [
+    {
+      "path": ".",
+    },
+    {
+      "path": "../colorvaluechart",
+    },
+    {
+      "path": "../../../python/sorcerer",
+    },
+    {
+      "path": "../../..",
+    },
+  ],
+  "settings": {
+    "typescript.tsdk": "node_modules/typescript/lib",
+    "java.compile.nullAnalysis.mode": "disabled",
+  },
 }
